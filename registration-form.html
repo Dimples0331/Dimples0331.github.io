@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Registration Form</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Nanjing University of Information Science &amp; Technology</h1>
+    <h2>Student Registration Form</h2>
+
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="campus-info.html">Campus Info</a> |
+            <a href="about.html">About Us</a> |
+            <a href="multimedia.html">Multimedia</a> |
+            <a href="registration-form.html">Registration</a> |
+            <a href="login.html">Login</a> |
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    <h3>Personal Information</h3>
+
+    <form action="submit-form.html" method="get">
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name"><br><br>
+
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" placeholder="Enter a password"><br><br>
+
+        <label>Gender:</label><br>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+
+        <label for="major">Select Your Major:</label><br>
+        <select id="major" name="major">
+            <option value="Computer Science">Computer Science</option>
+            <option value="Environmental Science">Environmental Science</option>
+            <option value="Business Administration">Business Administration</option>
+            <option value="Physics">Physics</option>
+        </select><br><br>
+
+        <label>Skills (choose all that apply):</label><br>
+        <input type="checkbox" id="coding" name="skills" value="coding">
+        <label for="coding">Coding</label><br>
+        <input type="checkbox" id="design" name="skills" value="design">
+        <label for="design">Design</label><br>
+        <input type="checkbox" id="writing" name="skills" value="writing">
+        <label for="writing">Writing</label><br>
+        <input type="checkbox" id="public_speaking" name="skills" value="public_speaking">
+        <label for="public_speaking">Public Speaking</label><br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear Form">
+    </form>
+
+    <p>
+        <button type="button" onclick="location.href='login.html'">Go to Login</button>
+        Already registered? <a href="login.html">Log in here</a>.
+    </p>
+
+    <footer>
+        <p>&copy; 2025 Campus Website. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
