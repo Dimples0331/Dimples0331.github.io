@@ -6,7 +6,7 @@ and is deployed with GitHub Pages.
 
 ## Live site
 
-Published at: https://<username>.github.io
+Published at: **https://dimples0331.github.io**
 
 ## Project structure
 
